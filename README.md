@@ -2,6 +2,7 @@
 Garrysmod: SpeedUp Your server!
 
 - hook.lua -> your_server\garrysmod\lua\includes\modules
+- rename hook_v2.lua to hook.lua and place here -> your_server\garrysmod\lua\includes\modules
 
 # Credits
 - https://github.com/swampservers/contrib/blob/master/lua/swamp/sh_meta.lua
